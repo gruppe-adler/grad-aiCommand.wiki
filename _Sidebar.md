@@ -9,3 +9,7 @@ GRAD AI Command
 * [[Usage]]
 
 ### [[Functions]]
+* [[setCanGiveCommands]]
+* [[setCanReceiveCommands]]
+* [[setGivePermissionLevel]]
+* [[setReceivePermissionLevel]]
