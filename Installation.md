@@ -13,10 +13,6 @@
 class CfgFunctions {
     #include "modules\grad-aicommand\cfgFunctions.hpp"
 };
-
-class RscTitles {
-    #include "modules\grad-aicommand\dialog\hint\title.hpp"
-};
 ```
 
 ## Via `npm`
@@ -31,10 +27,6 @@ _for details about what npm is and how to use it, look it up on [npmjs.com](http
 
 class CfgFunctions {
     #include "node_modules\grad-aicommand\cfgFunctions.hpp"
-};
-
-class RscTitles {
-    #include "node_modules\grad-aicommand\dialog\hint\title.hpp"
 };
 ```
 
