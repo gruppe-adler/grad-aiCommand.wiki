@@ -18,6 +18,6 @@ A map will open, displaying all units in the selected unit's group and their exi
 The selected unit's group will start executing their commands.
 
 ## Next Page
-Now that we have configured the module, let's take a look at the tools we have to implement it in our mission.
+Now that we know the basics, let's take a closer look at the waypoint settings.
 
-[![](http://i.imgur.com/G0ZmvsF.png)](Functions)
+[![](http://i.imgur.com/G0ZmvsF.png)](Waypoint-Settings)

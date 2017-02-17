@@ -7,6 +7,7 @@ GRAD AI Command
 * [[Installation]]
 * [[Configuration]]
 * [[Usage]]
+* [[Waypoint-Settings]]
 
 ### [[Functions]]
 * [[setCanGiveCommands]]
