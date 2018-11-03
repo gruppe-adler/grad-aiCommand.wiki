@@ -6,3 +6,4 @@ Function                                                                    | De
 [`grad_aicommand_fnc_setCanReceiveCommands`](setCanReceiveCommands)         | Sets if a unit can receive commands.
 [`grad_aicommand_fnc_setGivePermissionLevel`](setGivePermissionLevel)       | Sets the give permission level of a unit.
 [`grad_aicommand_fnc_setReceivePermissionLevel`](setReceivePermissionLevel) | Sets the receive permission level of a unit.
+[`grad_aicommand_fnc_setCanUseHighcommand`](setCanUseHighcommand)           | Sets if a unit can use high command mode.
