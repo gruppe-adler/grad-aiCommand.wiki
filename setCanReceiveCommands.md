@@ -1,13 +1,13 @@
 ## grad_aicommand_fnc_setCanReceiveCommands
-Sets if a unit can receive commands from players. Effect is global.  
+Sets if a unit or a group can receive commands from players. If the value of a leader differs from that of his group, the leader's value takes precedence. If neither is set, the  `canReceiveCommandsDefault` value is used. Effect is global.  
 
 ## Syntax
-`[unit, canReceive] call grad_aicommand_fnc_setCanReceiveCommands`
+`[unitOrGroup, canReceive] call grad_aicommand_fnc_setCanReceiveCommands`
 
-Parameter  | Explanation
------------|---------------------------------------------------
-unit       | Object - The unit to set the receive commands ability of.
-canReceive | Bool - Can this unit receive commands?
+Parameter   | Explanation
+------------|-------------------------------------------------------------------
+unitOrGroup | Object or Group - The unit to set the receive commands ability of.
+canReceive  | Bool - Can this unit receive commands?
 
 ## Example
 ```sqf

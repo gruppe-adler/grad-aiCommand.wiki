@@ -1,23 +1,23 @@
-## Interact
-Interact with an AI with ACE. Navigate to the *AI command* node and choose one of the available actions. This will only show up if you can give commands, the ai can receive commands and your permission level is higher or equal to what the AI needs.
+## Direct Orders
+You can use ACE Interact on an AI and select *AI Command* to give orders to that unit's group. Waypoint execution will be paused while you are interacting. As soon as you close the dialog, the group will proceed to their first waypoint.
 
-![](http://i.imgur.com/YlGTYwe.jpg)
+## Highcommand Mode
+You can also ACE Selfinteract and choose *AI Command* to enter the highcommand mode. In this mode, all editable groups are shown on the map. Leftclick on a group to select it. Waypoints of the selected group are shown.
 
-### Leave Group
-The unit will leave its current group and be placed in a new one.
+## Group Contextmenu
+Rightclick on a group to edit it.
 
-### Join Nearest Group
-If there are any other allied non-player groups within 50m, the unit will leave its current group and join the nearest group found.
+* If you are kick a unit from a group while in direct order mode, the kicked unit's new group will also be editable.
+* If you pause a group's waypoint execution, the units will stop moving. That means they will still respond to enemies, but they will not be able to run for cover.
 
-### Edit Commands
-A map will open, displaying all units in the selected unit's group and their existing commands. Leftclick anywhere to add a new waypoint. Rightclick on a waypoint to open the context menu. Rightlick again to close the context menu. Press escape or your map key to close the map.
+## Waypoint Contextmenu
+Rightclick a waypoint to edit it.
 
-![](http://i.imgur.com/EAEX0FT.jpg)
-
-### Execute Commands
-The selected unit's group will start executing their commands.
-
-## Next Page
-Now that we know the basics, let's take a closer look at the waypoint settings.
-
-[![](http://i.imgur.com/G0ZmvsF.png)](Waypoint-Settings)
+* Waypoint types are explained [here](https://community.bistudio.com/wiki/Waypoint_types)
+* Behaviour is explained [here](https://community.bistudio.com/wiki/AI_Behaviour)
+* Combat modes are explained [here](https://community.bistudio.com/wiki/Combat_Modes)
+* under Actions you can find some custom commands, that the group will execute once they reach that waypoint
+    - *Search Nearby* will make a group search the nearest building, then resume waypoint execution.
+    - *Defend* will make a group defend an area 50m around this waypoint. This means some units will patrol, others will take static weapons, others will stand guard.
+    - *Garrison* lets a group take defensive positions in nearby buildings. The group will only ungarrison once a new waypoint is ordered.
+    - *Random Patrol* will automatically create new random patrol waypoints, once this waypoint is reached.
