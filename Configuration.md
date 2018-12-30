@@ -33,7 +33,7 @@ Create one class per entry within the child classes mentioned above. Each one on
 
 Attribute   | Explanation
 ------------|-----------------------------------------------------
-displayName | String - Name that will be displayed in contextmenu.
+displayName | String - Name that will be displayed in context menu.
 statement   | String - Statement that will be executed.
 
 
