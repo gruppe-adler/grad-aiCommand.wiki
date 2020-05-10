@@ -7,7 +7,7 @@ You can also ACE Selfinteract and choose *AI Command* to enter the highcommand m
 ## Group Contextmenu
 Rightclick on a group to edit it.
 
-* If you are kick a unit from a group while in direct order mode, the kicked unit's new group will also be editable.
+* If you kick a unit from a group while in direct order mode, the kicked unit's new group will also be editable.
 * If you pause a group's waypoint execution, the units will stop moving. That means they will still respond to enemies, but they will not be able to run for cover.
 
 ## Waypoint Contextmenu
